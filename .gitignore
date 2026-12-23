@@ -1,0 +1,7 @@
+HANDOFF.md
+*.jsonl
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
